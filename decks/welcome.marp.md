@@ -4,7 +4,7 @@ theme: default
 paginate: true
 size: 16:9
 title: Welcome to Wilson's Lawn Maintenance on GitHub
-description: A work in progress. A short first walk through the business's home on GitHub, for the day it is wanted, in seven stops.
+description: Consistent service yielding high quality outcomes. A short first walk through the business's home on GitHub, for the day it is wanted, in seven stops.
 style: |
   /* Tone: the organisation's four shades from my-template/proposals-template/TONES.md (bare hex, no #). The ground is
      the walkthrough deck's slate for every family; the family shows in the left rule, the stops, the headings' rule and
@@ -49,7 +49,7 @@ style: |
 <!-- _class: lead -->
 <!-- _paginate: false -->
 
-<span class="kicker">A WORK IN PROGRESS · WILSON'S LAWN MAINTENANCE</span>
+<span class="kicker">CONSISTENT SERVICE YIELDING HIGH QUALITY OUTCOMES · WILSON'S LAWN MAINTENANCE</span>
 
 # Welcome to Wilson's Lawn Maintenance on GitHub
 
@@ -61,7 +61,7 @@ style: |
 
 ---
 
-# <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" /> <path d="M20 3v4" /> <path d="M22 5h-4" /> <path d="M4 17v2" /> <path d="M5 18H3" /></svg> A work in progress
+# <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" /> <path d="M20 3v4" /> <path d="M22 5h-4" /> <path d="M4 17v2" /> <path d="M5 18H3" /></svg> The business's home on GitHub
 
 - <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1" /> <path d="M12 8v13" /> <path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7" /> <path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5" /></svg> **A gift, in the business's own name:** the logo and the photos from the Facebook page already kept in [brand-assets](https://github.com/WILSONSLAWNMAINTENANCE/brand-assets), with a page saying who may use them.
 - <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 4h3a2 2 0 0 1 2 2v14" /> <path d="M2 20h3" /> <path d="M13 20h9" /> <path d="M10 12v.01" /> <path d="M13 4.562v16.157a1 1 0 0 1-1.242.97L5 20V5.562a2 2 0 0 1 1.515-1.94l4-1A2 2 0 0 1 13 4.561Z" /></svg> **Kept ready:** the business's own home on GitHub, with a private reading room, its procedures and its proposals, each a page and a PDF.
