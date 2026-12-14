@@ -51,9 +51,10 @@ day the business wants it. Nothing here asks anything of a customer, and nothing
 | [brand-assets](https://github.com/WILSONSLAWNMAINTENANCE/brand-assets) | the logo, the photos from the business's Facebook page, and who may use them |
 | [reading-room-public](https://github.com/WILSONSLAWNMAINTENANCE/reading-room-public) | the reading room's public front page, and only the pages listed for visitors (copied in by a sync, never edited by hand) |
 | [ops-standard-operating-procedures-public](https://github.com/WILSONSLAWNMAINTENANCE/ops-standard-operating-procedures-public) | the procedures listed for visitors (copied in by a sync, never edited by hand) |
+| [changelog-astro-public](https://github.com/WILSONSLAWNMAINTENANCE/changelog-astro-public) | the AstroLog's built pages: every change to this home, in plain words, served at [wilsonslawnmaintenance.github.io/changelog-astro-public](https://wilsonslawnmaintenance.github.io/changelog-astro-public/) (copied in by a machine, never edited by hand) |
 
-Private, for the owners: `reading-room`, `ops-standard-operating-procedures`, `proposals`, `legal`. Their names are
-public; their contents are not.
+Private, for the owners: `reading-room`, `ops-standard-operating-procedures`, `proposals`, `legal`, and
+`changelog-astro`, where the AstroLog's entries are written. Their names are public; their contents are not.
 
 ## <img src="https://raw.githubusercontent.com/WILSONSLAWNMAINTENANCE/.github/main/profile/assets/icons/shield-check.svg" width="24" height="24" alt=""> Community health
 
