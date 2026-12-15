@@ -1,12 +1,13 @@
 <p align="center">
-  <img alt="Wilson's Lawn Maintenance on GitHub: five green waves roll across a field, like stripes on a freshly mown lawn. Lawn care in Glen Rock, PA and York County. A work in progress." src="https://raw.githubusercontent.com/WILSONSLAWNMAINTENANCE/.github/main/profile/assets/banner.svg" width="100%">
+  <img alt="Wilson's Lawn Maintenance on GitHub: a working day on a lawn. The sun comes up over a hedge, and a mower cuts the lawn in eleven stripes, one for each repository, back and forth so they lie light and dark in turn, then parks where it finished. Lawn care in Glen Rock, PA and York County. Consistent service yielding high quality outcomes." src="https://raw.githubusercontent.com/WILSONSLAWNMAINTENANCE/.github/main/profile/assets/banner.svg" width="100%">
 </p>
+<p align="center"><sub><a href="https://wilsonslawnmaintenance.github.io/replay/">Play it again</a> · it also plays again by itself every three minutes</sub></p>
 
 <p align="center">
   <a href="https://www.facebook.com/WilsonslawnmaintenancePA/"><img alt="The business on Facebook" src="https://img.shields.io/badge/the_business-Facebook-65a30d?style=flat-square"></a>
   <a href="https://github.com/WILSONSLAWNMAINTENANCE/.github/blob/main/OPENING-YOUR-GIFT.md"><img alt="Opening your gift" src="https://img.shields.io/badge/opening-your_gift-4d7c0f?style=flat-square"></a>
   <a href="https://github.com/WILSONSLAWNMAINTENANCE/.github/blob/main/decks/welcome.marp.pdf"><img alt="Welcome deck" src="https://img.shields.io/badge/welcome-deck-365314?style=flat-square"></a>
-  <img alt="A work in progress" src="https://img.shields.io/badge/status-a_work_in_progress-64748b?style=flat-square">
+  <img alt="Consistent service yielding high quality outcomes" src="https://img.shields.io/badge/consistent_service-yielding_high_quality_outcomes-4d7c0f?style=flat-square">
 </p>
 
 ## <img src="https://raw.githubusercontent.com/WILSONSLAWNMAINTENANCE/.github/main/profile/assets/icons/sprout.svg" width="24" height="24" alt=""> Keeping it green
@@ -16,8 +17,8 @@ firewood, and snow removal when the season turns. The business is Jeffrey Wilson
 [Facebook](https://www.facebook.com/WilsonslawnmaintenancePA/), by phone at (717) 825-8432, or by email at
 Wilsonj84321@gmail.com.
 
-This is the business's home on GitHub: **a work in progress**, set up as a gift by Jeff's brother and kept ready for the
-day the business wants it. Nothing here asks anything of a customer, and nothing here is needed to book a job.
+This is the business's home on GitHub, set up as a gift by Jeff's brother and kept ready for the day the business wants
+it. In the business's own words: **consistent service yielding high quality outcomes**. Nothing here asks anything of a customer, and nothing here is needed to book a job.
 
 - <img src="https://raw.githubusercontent.com/WILSONSLAWNMAINTENANCE/.github/main/profile/assets/icons/gift.svg" width="16" height="16" alt=""> **A gift, opened at the business's own pace:** [Opening your gift](https://github.com/WILSONSLAWNMAINTENANCE/.github/blob/main/OPENING-YOUR-GIFT.md) says what has been given, in plain words, and asks for nothing.
 - <img src="https://raw.githubusercontent.com/WILSONSLAWNMAINTENANCE/.github/main/profile/assets/icons/door-open.svg" width="16" height="16" alt=""> **Kept ready:** a private reading room, the business's procedures and its proposals, each a page with a PDF beside it.
