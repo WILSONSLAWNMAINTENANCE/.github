@@ -73,3 +73,5 @@ Private, for the owners: `reading-room`, `ops-standard-operating-procedures`, `p
 ---
 
 <p align="center"><sub>Kept ready by the drasticstatic lab as a brother's gift. The business is welcome to reshape this space whenever it likes. Icons: Lucide (ISC).</sub></p>
+
+<p align="center"><sub><a href="https://github.com/WILSONSLAWNMAINTENANCE/.github/blob/main/DISCLAIMER.md">Disclaimer: offered as it is, in plain words</a></sub></p>
