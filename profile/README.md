@@ -5,6 +5,9 @@
 
 <p align="center">
   <a href="https://www.facebook.com/WilsonslawnmaintenancePA/"><img alt="The business on Facebook" src="https://img.shields.io/badge/the_business-Facebook-65a30d?style=flat-square"></a>
+  <a href="https://wilsonslawnmaintenance.github.io/"><img alt="Front page: wilsonslawnmaintenance.github.io" src="https://img.shields.io/badge/front_page-wilsonslawnmaintenance.github.io-4d7c0f?style=flat-square"></a>
+  <a href="https://wilsonslawnmaintenance.github.io/changelog-astro-public/"><img alt="Wilson's Lawn Maintenance AstroLog: changelog and library" src="https://img.shields.io/badge/AstroLog-changelog_%26_library-365314?style=flat-square"></a>
+  <a href="https://wilsonslawnmaintenance.github.io/reading-room-public/"><img alt="Reading room, for visitors" src="https://img.shields.io/badge/reading_room-for_visitors-65a30d?style=flat-square"></a>
   <a href="https://github.com/WILSONSLAWNMAINTENANCE/.github/blob/main/OPENING-YOUR-GIFT.md"><img alt="Opening your gift" src="https://img.shields.io/badge/opening-your_gift-4d7c0f?style=flat-square"></a>
   <a href="https://github.com/WILSONSLAWNMAINTENANCE/.github/blob/main/decks/welcome.marp.pdf"><img alt="Welcome deck" src="https://img.shields.io/badge/welcome-deck-365314?style=flat-square"></a>
   <img alt="Consistent service yielding high quality outcomes" src="https://img.shields.io/badge/consistent_service-yielding_high_quality_outcomes-4d7c0f?style=flat-square">
